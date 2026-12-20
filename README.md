@@ -3,8 +3,8 @@
 Web estática con el análisis del equipo (Primera Divisió, Grupo 13, 2026-27): dos pestañas: «Equipo» (novedades, panel de datos, última jornada, plan, datos FCF y archivo del análisis) y «Rivales» (próximo rival con su estudio y PDF, y fichas de los rivales de la primera vuelta).
 
 - `index.html`: la página (autocontenida; solo carga el contador de visitas de GoatCounter, sin cookies).
-- Informes descargables: `Informe_Rival_Igualada_B_Cadete.pdf`, `Informe_UE_Castelldefels_B_Cadete.pdf`, `Informe_Rival_Martorell_B_J13.pdf`.
+- Informes descargables: `Informe_Rival_Martorell_B_J13.pdf`, `Informe_UE_Castelldefels_B_Cadete.pdf`, `Informe_Rival_Igualada_B_Cadete.pdf`.
 
 Publicación: subir esta carpeta a un repositorio y activar GitHub Pages (rama principal, carpeta raíz).
 
-Fuentes: actas FCF, vídeos de partidos y Esport+ · Actualizado 13/12/2026.
+Fuentes: actas FCF, vídeos de partidos y Esport+ · Actualizado 20/12/2026.
